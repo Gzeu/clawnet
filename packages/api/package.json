@@ -24,7 +24,7 @@
     "@clawnet/message-bus": "workspace:*",
     "@clawnet/memory": "workspace:*",
     "fastify": "^4.26.0",
-    "@fastify/websocket": "^10.0.1",
+    "@fastify/websocket": "^11.3.8",
     "@fastify/cors": "^9.0.1",
     "uuid": "^9.0.0"
   },
