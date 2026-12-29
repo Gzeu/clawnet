@@ -1,3 +1,5 @@
 export class SDK {
-  constructor() {}
+  constructor() {
+    Object.freeze(this);
+  }
 }
